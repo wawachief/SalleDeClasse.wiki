@@ -1,8 +1,10 @@
 # Different signals description used to communicate within the app.
-All signals are defined by the *Controller* and assigned by it into other classes.
+*The Class in which the signal is defined is also the handler of the signal.*
 
-|**Signal name**|**Role**|**Slots**|**Emitter Class**|***Controller* Triggered Method**|
+|**Signal**|**Role**|**Slots**|**Emitter Class**|**Triggered Method**|
 |---|---|---|---|---|
-|sig_add_tile|Creates a desk at a random (free) position|None|view_mainframe.CentralWidget|create_desk()|
-|sig_quit|Saves the DataBase before quitting the app|None|view_mainframe.ViewMainFrame|do_quit()|
-|sig_canvas_click|Performs a desk creation on the click position|tuple|view_canvas.ViewCanvas|add_desk()|
+|Controller.sig_add_tile|Creates a desk at a random (free) position|None|view_mainframe.CentralWidget|create_desk()|
+|Controller.sig_quit|Saves the DataBase before quitting the app|None|view_mainframe.ViewMainFrame|do_quit()|
+|Controller.sig_canvas_click|Performs a desk creation on the click position|tuple|view_canvas.ViewCanvas|add_desk()|
+|ViewCanvas.sig_move_ended|Handles the move animations count for the UI update timer|None|view_canvas.ViewTile|on_move_ended()|
+|ViewTile.sig_move_update|Updates the current position of a tile|int, int|view_canvas.MoveAnimationThread|__on_move_updated()|
