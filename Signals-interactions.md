@@ -9,3 +9,4 @@
 |ViewCanvas.sig_move_ended|Handles the move animations count for the UI update timer|None|view_canvas.ViewTile|on_move_ended()|
 |ViewTile.sig_move_update|Updates the current position of a tile|int, int|view_canvas.MoveAnimationThread|__on_move_updated()|
 |ViewTile.sig_thread_finished|Ends the animation operation|None|view_canvas.MoveAnimationThread|__process_animation_ended()|
+|CentralWidget.sig_move_animation_ended|Enables the switch perspective button once the previous animation ends|None|view_canvas.ViewCanvas|on_move_animation_ended()|
