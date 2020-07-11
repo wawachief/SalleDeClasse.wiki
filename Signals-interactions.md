@@ -15,3 +15,5 @@
 |Controller. sig_course_changed|Updates the displayed course|int|view_courses. ViewCoursePanel|on_course_changed()|
 |Controller. sig_create_course|Creates a new course|str|view_add_widget. ViewAddWidget|on_create_course()|
 |Controller. sig_topic_changed|Updates the topic of the selected course|str|view_board. ViewTopics|on_topic_changed()|
+|Controller. sig_student_group_changed|Updates the list of students given the selected group|str|view_toolbar. ViewStudentListToolbar|on_student_group_changed()|
+|Controller. sig_student_selected|*To be determined*|int|view_students. ViewStudentPanel|on_student_selected()|
