@@ -1,0 +1,1 @@
+![Database structure](https://raw.githubusercontent.com/wawachief/SalleDeClasse/develop/doc/bdd/mocodo_notebook/sandbox.svg)
